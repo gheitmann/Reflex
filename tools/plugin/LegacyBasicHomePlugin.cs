@@ -16,6 +16,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             public string Name;
             public int Hyperlink;
             public string Background;
+            public string RecentMedia;
             public List<MenuEntry> Children = new List<MenuEntry>();
         }
 
@@ -44,6 +45,11 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
         {
             if (string.IsNullOrEmpty(value)) value = " ";
             GUIPropertyManager.SetProperty(name, value);
+        }
+
+        private static void SetBlank(string name)
+        {
+            GUIPropertyManager.SetProperty(name, "");
         }
 
         private string SkinName()
@@ -99,6 +105,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
                 MenuEntry e = new MenuEntry();
                 e.Name = name;
                 e.Hyperlink = EntryInt(section, "menuItemHyperlink" + i, 0);
+                e.RecentMedia = EntryValue(section, "menuItemRecentMedia" + i, "");
                 string bg = EntryValue(section, "menuItemBgImage" + i, "");
                 if (bg.Length > 0 && isReflex && (bg.Contains(".jpg") || bg.Contains(".png"))) e.Background = bgPrefix + bg;
                 else if (bg.Length > 0 && !isReflex) e.Background = bgPrefix + bg;
@@ -140,7 +147,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
 
         private void SetSubmenu()
         {
-            for (int i = 1; i <= 6; i++) SetProp("#subitem" + i, " ");
+            for (int i = 1; i <= 6; i++) SetBlank("#subitem" + i);
             try { GUIControl.HideControl(BasicHomeWindow, 566); } catch { }
             if (entries.Count == 0) return;
             List<MenuEntry> children = entries[pointer].Children;
@@ -168,6 +175,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             SetProp("#bottomitem1", Heading(pointer + 1));
             SetProp("#bottomitem2", Heading(pointer + 2));
             SetProp("#bottomitem3", Heading(pointer + 3));
+            UpdateRecentMedia();
             try
             {
                 string h = Heading(pointer);
@@ -177,15 +185,23 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
                 GUIControl.SetControlLabel(BasicHomeWindow, 802, h);
                 GUIControl.SetControlLabel(BasicHomeWindow, 901, h);
                 GUIControl.SetControlLabel(BasicHomeWindow, 902, h);
-                foreach (int id in new int[] { 101, 201, 301, 401 }) { try { GUIControl.SetControlLabel(BasicHomeWindow, id, t3); } catch { } }
-                foreach (int id in new int[] { 102, 202, 302, 402 }) { try { GUIControl.SetControlLabel(BasicHomeWindow, id, t2); } catch { } }
-                foreach (int id in new int[] { 103, 203, 303, 403 }) { try { GUIControl.SetControlLabel(BasicHomeWindow, id, t1); } catch { } }
-                foreach (int id in new int[] { 105, 205, 305, 405 }) { try { GUIControl.SetControlLabel(BasicHomeWindow, id, b1); } catch { } }
-                foreach (int id in new int[] { 106, 206, 306, 406 }) { try { GUIControl.SetControlLabel(BasicHomeWindow, id, b2); } catch { } }
-                foreach (int id in new int[] { 107, 207, 307, 407 }) { try { GUIControl.SetControlLabel(BasicHomeWindow, id, b3); } catch { } }
             }
             catch { }
             UpdateOverlayLabels();
+        }
+
+        private void UpdateRecentMedia()
+        {
+            if (!isReflex || entries.Count == 0) return;
+            string media = entries[pointer].RecentMedia ?? "";
+            try
+            {
+                if (media == "Music") GUIControl.ShowControl(BasicHomeWindow, 117); else GUIControl.HideControl(BasicHomeWindow, 117);
+                if (media == "Recordings") GUIControl.ShowControl(BasicHomeWindow, 118); else GUIControl.HideControl(BasicHomeWindow, 118);
+                if (media == "MovingPictures") GUIControl.ShowControl(BasicHomeWindow, 119); else GUIControl.HideControl(BasicHomeWindow, 119);
+                if (media == "TVSeries") GUIControl.ShowControl(BasicHomeWindow, 120); else GUIControl.HideControl(BasicHomeWindow, 120);
+            }
+            catch { }
         }
 
         private void UpdateOverlayLabels()
@@ -304,7 +320,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             if (isReflex)
             {
                 SetProp("#firstload", "Yes");
-                SetProp("#mainmenu", "801");
+                SetProp("#mainmenu", "901");
                 SetProp("#menu_paused", "no");
             }
             GUIGraphicsContext.OnNewAction += OnAction;

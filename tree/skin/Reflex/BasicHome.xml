@@ -136,6 +136,7 @@
 	<id>117</id>
 	<posX>2000</posX>
 	<label>Music</label>
+	<visible>false</visible>
 </control>
 
 <control>
@@ -144,6 +145,7 @@
 	<id>118</id>
 	<posX>2000</posX>
 	<label>Recordings</label>
+	<visible>false</visible>
 </control>
 
 <control>
@@ -152,6 +154,7 @@
 	<id>119</id>
 	<posX>2000</posX>
 	<label>MovingPictures</label>
+	<visible>false</visible>
 </control>
 
 <control>
@@ -160,6 +163,7 @@
 	<id>120</id>
 	<posX>2000</posX>
 	<label>TVSeries</label>
+	<visible>false</visible>
 </control>
 
  <!-- Weather conditionals -->
@@ -1551,7 +1555,7 @@
 	<shadowDistance>1</shadowDistance>
 	<shadowColor>ff3d3d3d</shadowColor>
 		<animation effect="fade" start="100" end="0" time="0" reversible="false">Visible</animation>
-			<visible>[!Control.IsVisible(202) + !Control.IsVisible(302) + !Control.IsVisible(402)] + [string.equals(#mainmenu,801) | Control.HasFocus(601) | Control.HasFocus(602) | Control.HasFocus(603) | Control.HasFocus(604) | Control.HasFocus(605)]</visible>
+			<visible>false</visible>
 	<animation effect="slide" start="0,0" end="0,-127" time="250" acceleration="-0.4" reversible="false">Visible</animation>
 	</control>
 	
