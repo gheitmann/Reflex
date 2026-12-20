@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>9814</id>
   <defaultcontrol>10</defaultcontrol>
@@ -9,7 +9,7 @@
 	<!-- Star Controls -->
     <control>
 		<description>1 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>100</id>
 		<posX>440</posX>
 		<posY>385</posY>
@@ -24,7 +24,7 @@
 
     <control>
 		<description>2 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>101</id>
 		<posX>480</posX>
 		<posY>385</posY>
@@ -39,7 +39,7 @@
 
     <control>
 		<description>3 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>102</id>
 		<posX>520</posX>
 		<posY>385</posY>
@@ -54,7 +54,7 @@
 
     <control>
 		<description>4 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>103</id>
 		<posX>560</posX>
 		<posY>385</posY>
@@ -69,7 +69,7 @@
 	
     <control>
 		<description>5 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>104</id>
 		<posX>600</posX>
 		<posY>385</posY>
@@ -84,7 +84,7 @@
 	
 	<control>
 		<description>6 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>105</id>
 		<posX>640</posX>
 		<posY>385</posY>
@@ -99,7 +99,7 @@
 	
 	<control>
 		<description>7 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>106</id>
 		<posX>680</posX>
 		<posY>385</posY>
@@ -114,7 +114,7 @@
 	
 	<control>
 		<description>8 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>107</id>
 		<posX>720</posX>
 		<posY>385</posY>
@@ -129,7 +129,7 @@
 	
 	<control>
 		<description>9 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>108</id>
 		<posX>760</posX>
 		<posY>385</posY>
@@ -144,7 +144,7 @@
 	
 	<control>
 		<description>10 Star</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>109</id>
 		<posX>800</posX>
 		<posY>385</posY>

@@ -117,7 +117,7 @@
 				<control>
 					<id>3</id>
 					<description>Case sensitivity</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<label>Case sensitive</label>
 					<ondown>5</ondown>
 					<onup>6</onup>

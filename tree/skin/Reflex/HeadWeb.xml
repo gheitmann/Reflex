@@ -197,7 +197,7 @@
 				
 				<control>
 					<description>Only HD movies</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<id>10</id>
 					<label>#HeadWeb.Translation.OnlyHDMovies.Label</label>
 					<onleft>10</onleft>

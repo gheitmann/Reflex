@@ -1,4 +1,4 @@
-﻿<window>
+<window>
   <id>3847</id>
   <defaultcontrol>2</defaultcontrol>
   <allowoverlay>no</allowoverlay>
@@ -141,7 +141,7 @@
     
         <control>
             <description>Pause Queue</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <id>6</id>
     	    <posX>130</posX>
     		<posY>540</posY>

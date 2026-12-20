@@ -43,7 +43,7 @@
 		<layout>GridLayout(2, 7, 42, 0, 1)</layout>
 		<control>
 			<description>Volume Display</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>30</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -58,7 +58,7 @@
 
 		<control>
 			<description>Progress display</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>31</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -72,7 +72,7 @@
 
 		<control>
 			<description>Disk Icon</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>32</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -86,7 +86,7 @@
 
 		<control>
 			<description>Media Status</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>33</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -100,7 +100,7 @@
 
 		<control>
 			<description>CD/DVD Status</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>34</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -114,7 +114,7 @@
 
 		<control>
 			<description>Use Custom Font</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>35</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -128,7 +128,7 @@
 
 		<control>
 			<description>Use Large Icons</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>36</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -142,7 +142,7 @@
 
 		<control>
 			<description>Use Custom Large Icons</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>37</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>
@@ -156,7 +156,7 @@
 
 		<control>
 			<description>Invert Large Icons</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>38</id>
 			<width>334</width>
 			<textureFocus>togglebutton_medium_on_focus.png</textureFocus>

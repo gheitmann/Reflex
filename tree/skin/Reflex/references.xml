@@ -108,7 +108,7 @@
 
 		<control>
 			<description>default togglebutton</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>1</id>
 			<posX>533</posX>
 			<posY>250</posY>

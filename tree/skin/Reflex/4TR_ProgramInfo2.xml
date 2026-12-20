@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>748</id>
   <defaultcontrol>2</defaultcontrol>
@@ -63,7 +63,7 @@
       </control>
       <control>
         <description>Only new episodes</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>5</id>
         <label>Only new episodes</label>
         <font>font12</font>

@@ -83,7 +83,7 @@
 
 		<control>
 			<description>Enable Subtitles</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>22</id>
 			<label>1196</label>
 			<width>550</width>
@@ -111,7 +111,7 @@
 
 		<control>
 			<description>Turn Off DXVA</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>23</id>
 			<label>1197</label>
 			<width>550</width>

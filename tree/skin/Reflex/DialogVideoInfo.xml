@@ -85,7 +85,7 @@
 			<control>
 				<id>3</id>
 				<description>Plot</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<label>207</label>
 				<onleft>3</onleft>
 				<onright>3</onright>
@@ -98,7 +98,7 @@
 			<control>
 				<id>7</id>
 				<description>User review</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<label>183</label>
 				<onleft>7</onleft>
 				<onright>7</onright>
@@ -111,7 +111,7 @@
 			<control>
 				<id>4</id>
 				<description>Cast</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<label>206</label>
 				<onleft>4</onleft>
 				<onright>4</onright>
@@ -137,7 +137,7 @@
 			<control>
 				<id>6</id>
 				<description>Watched</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<label>1010</label>
 				<onleft>6</onleft>
 				<onright>6</onright>

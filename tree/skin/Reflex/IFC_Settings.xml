@@ -297,7 +297,7 @@
         <control>
             <id>8</id>
             <description>Verbose Logging</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <onleft>10010</onleft>
             <onright>10010</onright>
             <onup>7</onup>

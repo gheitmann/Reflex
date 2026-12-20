@@ -70,7 +70,7 @@
 			<posY>195</posY>
       <control>
         <description>TV On/Off button</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>6</id>
         <label>707</label>
         <onup>9</onup>

@@ -97,7 +97,7 @@
       </control>
       <control>
         <description>hidden mode</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>505</id>
         <label>593</label>
         <onup>504</onup>

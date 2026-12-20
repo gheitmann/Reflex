@@ -63,7 +63,7 @@
 		
 		<control>
 			<description>Start in fullscreen mode</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>12</id>
 			<label>1047</label>
 			<width>550</width>
@@ -75,7 +75,7 @@
 		
 		<control>
 			<description>Screensaver</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>13</id>
 			<label>360</label>
 			<width>550</width>

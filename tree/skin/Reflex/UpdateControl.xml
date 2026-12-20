@@ -88,7 +88,7 @@
 			
 			<control>
 				<description>Filter Update</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>8</id>
 				<label>Filter update(s)</label>
 				<onup>3</onup>
@@ -106,7 +106,7 @@
 			
 			<control>
 				<description>Restore Points</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>5</id>
 				<label>Restore Points</label>
 				<onup>4</onup>

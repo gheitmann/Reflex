@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>30</id>
   <defaultcontrol>6</defaultcontrol>
@@ -69,7 +69,7 @@
 			<posY>195</posY>
       <control>
         <description>TV On/Off button</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>6</id>
         <label>707</label>
         <onup>8</onup>

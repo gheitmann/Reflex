@@ -17,7 +17,7 @@
 			
 			<control>
 				<description>1 Star</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>100</id>
 				<posX>868</posX>
 				<posY>550</posY>
@@ -32,7 +32,7 @@
 			
 			<control>
 				<description>2 Star</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>101</id>
 				<posX>908</posX>
 				<posY>550</posY>
@@ -47,7 +47,7 @@
 			
 			<control>
 				<description>3 Star</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>102</id>
 				<posX>948</posX>
 				<posY>550</posY>
@@ -62,7 +62,7 @@
 			
 			<control>
 				<description>4 Star</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>103</id>
 				<posX>988</posX>
 				<posY>550</posY>
@@ -77,7 +77,7 @@
 			
 			<control>
 				<description>5 Star</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>104</id>
 				<posX>1028</posX>
 				<posY>550</posY>

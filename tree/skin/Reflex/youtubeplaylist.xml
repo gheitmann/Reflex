@@ -100,7 +100,7 @@
 				<control>
 					<id>30</id>
 					<description>Repeat on/off button</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<label>486</label>
 					<onright>50</onright>
 					<onup>20</onup>
@@ -173,7 +173,7 @@
 				<control>
 					<id>27</id>
 					<description>scrobble on/off button</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<label>33000</label>
 					<onright>50</onright>
 					<onup>28</onup>

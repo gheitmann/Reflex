@@ -125,7 +125,7 @@
       </control>
       <control>
         <description>Only new episodes</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>5</id>
         <label>Only new Episodes</label>
         <onup>4</onup>

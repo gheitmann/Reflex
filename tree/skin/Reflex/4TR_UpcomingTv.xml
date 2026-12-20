@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>49848</id>
   <defaultcontrol>10</defaultcontrol>
@@ -77,7 +77,7 @@
         <label>Type:</label>
       </control>
       <control>
-        <type>togglebutton</type>
+        <type>button</type>
         <description>group by schedule</description>
         <id>12</id>
         <onleft>2</onleft>

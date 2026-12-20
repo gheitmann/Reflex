@@ -119,7 +119,7 @@
 				<control>
 					<id>11</id>
 					<description>Toggle button series</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<label>3019</label>
 					<onleft>11</onleft>
 					<onright>10</onright>

@@ -103,7 +103,7 @@
 	
     <control>
       <description>Biography</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>3</id>
       <label>1011</label>
       <font>font13</font>
@@ -117,7 +117,7 @@
 	
     <control>
       <description>Movies</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>4</id>
       <label>342</label>
       <onleft>22</onleft>

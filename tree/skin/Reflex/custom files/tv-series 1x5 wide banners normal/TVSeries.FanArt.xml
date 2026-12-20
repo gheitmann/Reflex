@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 	<id>9812</id>
 	<defaultcontrol>50</defaultcontrol>
@@ -160,7 +160,7 @@
 					</control>		
 					<control>
 						<description>Random Fanart</description>
-						<type>togglebutton</type>
+						<type>button</type>
 						<id>13</id>
 						<label>Random Fanart</label>
 						<onleft>50</onleft>

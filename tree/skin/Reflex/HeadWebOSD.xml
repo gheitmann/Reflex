@@ -126,7 +126,7 @@
 	
     <control>
 		<description>Subtitles Menu</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>218</id>
 		<posX>200</posX>
 		<posY>505</posY>
@@ -147,7 +147,7 @@
 	
 	<control>
 		<description>Audio Menu</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>221</id>
 		<posX>200</posX>
 		<posY>555</posY>
@@ -168,7 +168,7 @@
    
 	<control>
         <description>Video Menu</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>220</id>
         <posX>200</posX>
         <posY>605</posY>
@@ -319,7 +319,7 @@
 
     <control>
       <description>Bookmarks Menu</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>219</id>
       <posX>256</posX>
       <posY>537</posY>

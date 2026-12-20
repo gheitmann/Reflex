@@ -8,9 +8,9 @@ fanart home overlays, weather, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Reflex-0.0.1.2-MP139.mpe1`, 32,412,013 bytes, 1,244 files |
+| Package | `Reflex-0.0.1.3-MP139.mpe1`, 32,411,447 bytes, 1,244 files |
 | Extension GUID | `1f479ec0-f8fc-4598-ab38-77e862fa627a` |
-| SHA-256 | `014a2aad33c910eb867c580882688e0e42f6cd9a08bdc6a08c119bad86c1fb8d` |
+| SHA-256 | `316e43e0c4b16afba3dcf13683ea9c32fe5e27996a9b9e23246940bd9f85c972` |
 | Static audit | 272 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 153 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Reflex using theme Skin default` with real Reflex skin loaded (`Skin Folder ...\data\skin\Reflex`); Basic Home renders weather (6 C overcast), clock/date, left sidebar and clean static menu (My TV selected, Videos, Plugins, Music, Radio, Pictures, Settings); no raw #subitem labels |
 
@@ -35,9 +35,12 @@ fanart home overlays, weather, logos and plugin window skins.
   InfoService, SkinTranslations, LatestMediaHandler) are omitted; 1.39 ports or
   existing installations are used.
 
+- Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
+  (unknown control in 1.39).
+
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Reflex-0.0.0.999-MP139.mpe1`, then select **Reflex** in the skin settings.
+`Reflex-0.0.1.3-MP139.mpe1`, then select **Reflex** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

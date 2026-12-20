@@ -328,7 +328,7 @@
 				<control>
 					<id>30</id>
 					<description>Repeat on/off button</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<label>486</label>
 					<onright>50</onright>
 					<onup>20</onup>
@@ -337,7 +337,7 @@
 				<control>
 					<id>40</id>
 					<description>AutoPlay on/off button</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<label>Auto Play</label>
 					<onright>50</onright>
 					<onup>30</onup>
