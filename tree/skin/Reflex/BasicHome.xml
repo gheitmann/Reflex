@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 <id>35</id>
-<defaultcontrol>8101</defaultcontrol>
+<defaultcontrol>20000</defaultcontrol>
 <define>#labelFont:main_large</define>
 <define>#selectedfont:main_large</define>
 <define>#mainmenu:901</define>
@@ -644,7 +644,6 @@
 <control>
 	<type>group</type>
 	<dimColor>0xffffffff</dimColor>
-	<visible>!string.equals(#latestMediaHandler.music.latest1.thumb,)</visible>
 	
 	<control>
 		<description>Latest music 1 background</description>
@@ -861,7 +860,6 @@
 <control>
 	<type>group</type>
 	<dimColor>0xffffffff</dimColor>
-	<visible>!string.equals(#latestMediaHandler.tvrecordings.latest1.thumb,)</visible>
 	
 	<control>
 		<description>Latest recording 1 background</description>
@@ -1081,7 +1079,6 @@
 <control>
 	<type>group</type>
 	<dimColor>0xffffffff</dimColor>
-	<visible>!string.equals(#latestMediaHandler.movingpicture.latest1.thumb,)</visible>
 	
 	<control>
 		<description>Latest movie 1 background</description>
@@ -1260,7 +1257,6 @@
 <control>
 	<type>group</type>
 	<dimColor>0xffffffff</dimColor>
-	<visible>!string.equals(#latestMediaHandler.tvseries.latest1.serieThumb,)</visible>
 	
 	<control>
 		<description>Latest tv-series 1 background</description>
@@ -1937,11 +1933,11 @@
 	<description>Leftmenu tab</description>
 	<type>image</type>
 	<id>566</id>
-	<visible>no</visible>
 	<posX>705</posX>
 	<posY>530</posY>
 	<width>21</width>
 	<height>21</height>
+	<visible>!string.equals(#subitem1,)</visible>
 	<animation effect="fade" start="0" end="100" time="200" delay="450">WindowOpen</animation>
 	<animation effect="fade" start="100" end="0" time="0" delay="0" reversible="false">WindowClose</animation>
 	<animation effect="fade" start="0" end="100" time="200" delay="450">Visible</animation>
@@ -1950,163 +1946,12 @@
 
 
 
-
-<!-- Static MediaPortal 1.39 fallback menu (Reflex BasicHome plugin is not available) -->
-<control>
-	<id>8100</id>
-	<description>Static Basic Home menu</description>
-	<type>group</type>
-	<defaultcontrol>8101</defaultcontrol>
-	<animation effect="fade" start="0" end="100" time="300" delay="400">WindowOpen</animation>
-	<control>
-		<description>Static Basic Home menu button</description>
-		<type>button</type>
-		<id>8101</id>
-		<posX>300</posX>
-		<posY>480</posY>
-		<width>420</width>
-		<height>52</height>
-		<label>My TV</label>
-		<font>main_large</font>
-		<textcolor>ffffffff</textcolor>
-		<textcolorNoFocus>ffa9d0f7</textcolorNoFocus>
-		<textureFocus>basichome_play.png</textureFocus>
-		<textureNoFocus>-</textureNoFocus>
-		<hyperlink>1</hyperlink>
-		<onup>8107</onup>
-		<ondown>8102</ondown>
-		<onleft>8101</onleft>
-		<onright>8101</onright>
-	</control>
-	<control>
-		<description>Static Basic Home menu button</description>
-		<type>button</type>
-		<id>8102</id>
-		<posX>300</posX>
-		<posY>538</posY>
-		<width>420</width>
-		<height>52</height>
-		<label>Videos</label>
-		<font>main_large</font>
-		<textcolor>ffffffff</textcolor>
-		<textcolorNoFocus>ffa9d0f7</textcolorNoFocus>
-		<textureFocus>basichome_play.png</textureFocus>
-		<textureNoFocus>-</textureNoFocus>
-		<hyperlink>6</hyperlink>
-		<onup>8101</onup>
-		<ondown>8103</ondown>
-		<onleft>8102</onleft>
-		<onright>8102</onright>
-	</control>
-	<control>
-		<description>Static Basic Home menu button</description>
-		<type>button</type>
-		<id>8103</id>
-		<posX>300</posX>
-		<posY>596</posY>
-		<width>420</width>
-		<height>52</height>
-		<label>Plugins</label>
-		<font>main_large</font>
-		<textcolor>ffffffff</textcolor>
-		<textcolorNoFocus>ffa9d0f7</textcolorNoFocus>
-		<textureFocus>basichome_play.png</textureFocus>
-		<textureNoFocus>-</textureNoFocus>
-		<hyperlink>501</hyperlink>
-		<onup>8102</onup>
-		<ondown>8104</ondown>
-		<onleft>8103</onleft>
-		<onright>8103</onright>
-	</control>
-	<control>
-		<description>Static Basic Home menu button</description>
-		<type>button</type>
-		<id>8104</id>
-		<posX>300</posX>
-		<posY>654</posY>
-		<width>420</width>
-		<height>52</height>
-		<label>Music</label>
-		<font>main_large</font>
-		<textcolor>ffffffff</textcolor>
-		<textcolorNoFocus>ffa9d0f7</textcolorNoFocus>
-		<textureFocus>basichome_play.png</textureFocus>
-		<textureNoFocus>-</textureNoFocus>
-		<hyperlink>2</hyperlink>
-		<onup>8103</onup>
-		<ondown>8105</ondown>
-		<onleft>8104</onleft>
-		<onright>8104</onright>
-	</control>
-	<control>
-		<description>Static Basic Home menu button</description>
-		<type>button</type>
-		<id>8105</id>
-		<posX>300</posX>
-		<posY>712</posY>
-		<width>420</width>
-		<height>52</height>
-		<label>Radio</label>
-		<font>main_large</font>
-		<textcolor>ffffffff</textcolor>
-		<textcolorNoFocus>ffa9d0f7</textcolorNoFocus>
-		<textureFocus>basichome_play.png</textureFocus>
-		<textureNoFocus>-</textureNoFocus>
-		<hyperlink>34</hyperlink>
-		<onup>8104</onup>
-		<ondown>8106</ondown>
-		<onleft>8105</onleft>
-		<onright>8105</onright>
-	</control>
-	<control>
-		<description>Static Basic Home menu button</description>
-		<type>button</type>
-		<id>8106</id>
-		<posX>300</posX>
-		<posY>770</posY>
-		<width>420</width>
-		<height>52</height>
-		<label>Pictures</label>
-		<font>main_large</font>
-		<textcolor>ffffffff</textcolor>
-		<textcolorNoFocus>ffa9d0f7</textcolorNoFocus>
-		<textureFocus>basichome_play.png</textureFocus>
-		<textureNoFocus>-</textureNoFocus>
-		<hyperlink>4</hyperlink>
-		<onup>8105</onup>
-		<ondown>8107</ondown>
-		<onleft>8106</onleft>
-		<onright>8106</onright>
-	</control>
-	<control>
-		<description>Static Basic Home menu button</description>
-		<type>button</type>
-		<id>8107</id>
-		<posX>300</posX>
-		<posY>828</posY>
-		<width>420</width>
-		<height>52</height>
-		<label>Settings</label>
-		<font>main_large</font>
-		<textcolor>ffffffff</textcolor>
-		<textcolorNoFocus>ffa9d0f7</textcolorNoFocus>
-		<textureFocus>basichome_play.png</textureFocus>
-		<textureNoFocus>-</textureNoFocus>
-		<hyperlink>30</hyperlink>
-		<onup>8106</onup>
-		<ondown>8101</ondown>
-		<onleft>8107</onleft>
-		<onright>8107</onright>
-	</control>
-</control>
-
 <!--Submenu-->
 
 <control>
 	<id>500</id>
 	<description>submenu group</description>
 	<type>group</type>
-	<visible>no</visible>
 	<layout>StackLayout</layout>
 	<dimColor>ffffffff</dimColor>
 	<defaultcontrol>501</defaultcontrol>
@@ -2123,7 +1968,7 @@
 		<type>button</type>
 		<height>47</height>
 		<width>355</width>
-		<label>-</label>
+		<label>#subitem1</label>
 		<font>main_medium</font>
 		<textcolor>ffffffff</textcolor>
 		<shadowAngle>45</shadowAngle>
@@ -2137,7 +1982,7 @@
 		<onleft>2</onleft>
 		<ondown>502</ondown>
 		<onright>20000</onright>
-		<visible>no</visible>
+		<visible>!string.equals(#subitem1,)</visible>
 		<animation effect="fade" start="0" end="100" time="200" delay="450">Visible</animation>
 	</control>
 	
@@ -2146,7 +1991,7 @@
 		<type>button</type>
 		<height>47</height>
 		<width>355</width>
-		<label>-</label>
+		<label>#subitem2</label>
 		<font>main_medium</font>
 		<textcolor>ffffffff</textcolor>
 		<shadowAngle>45</shadowAngle>
@@ -2160,7 +2005,7 @@
 		<onleft>2</onleft>
 		<ondown>503</ondown>
 		<onright>20000</onright>
-		<visible>no</visible>
+		<visible>!string.equals(#subitem2,)</visible>
 		<animation effect="fade" start="0" end="100" time="200" delay="450">Visible</animation>
 	</control>
 	
@@ -2169,7 +2014,7 @@
 		<type>button</type>
 		<height>47</height>
 		<width>355</width>
-		<label>-</label>
+		<label>#subitem3</label>
 		<font>main_medium</font>
 		<textcolor>ffffffff</textcolor>
 		<shadowAngle>45</shadowAngle>
@@ -2183,7 +2028,7 @@
 		<onleft>2</onleft>
 		<ondown>504</ondown>
 		<onright>20000</onright>
-		<visible>no</visible>
+		<visible>!string.equals(#subitem3,)</visible>
 		<animation effect="fade" start="0" end="100" time="200" delay="450">Visible</animation>
 	</control>
 	
@@ -2192,7 +2037,7 @@
 		<type>button</type>
 		<height>47</height>
 		<width>355</width>
-		<label>-</label>
+		<label>#subitem4</label>
 		<font>main_medium</font>
 		<textcolor>ffffffff</textcolor>
 		<shadowAngle>45</shadowAngle>
@@ -2206,7 +2051,7 @@
 		<onleft>2</onleft>
 		<ondown>505</ondown>
 		<onright>20000</onright>
-		<visible>no</visible>
+		<visible>!string.equals(#subitem4,)</visible>
 		<animation effect="fade" start="0" end="100" time="200" delay="450">Visible</animation>
 	</control>
 	
@@ -2215,7 +2060,7 @@
 		<type>button</type>
 		<height>47</height>
 		<width>355</width>
-		<label>-</label>
+		<label>#subitem5</label>
 		<font>main_medium</font>
 		<textcolor>ffffffff</textcolor>
 		<shadowAngle>45</shadowAngle>
@@ -2229,7 +2074,7 @@
 		<ondown>505</ondown>
 		<onleft>2</onleft>
 		<onright>20000</onright>
-		<visible>no</visible>
+		<visible>!string.equals(#subitem5,)</visible>
 		<animation effect="fade" start="0" end="100" time="200" delay="450">Visible</animation>
 	</control>
 	

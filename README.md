@@ -8,9 +8,9 @@ fanart home overlays, weather, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Reflex-0.0.0.999-MP139.mpe1`, 32,404,610 bytes, 1,242 files |
+| Package | `Reflex-0.0.1.0-MP139.mpe1`, 32,412,319 bytes, 1,244 files |
 | Extension GUID | `1f479ec0-f8fc-4598-ab38-77e862fa627a` |
-| SHA-256 | `ac05686b3d43d35683ad03c03b57cea3276a0e1479ef823dce2662d3e585a298` |
+| SHA-256 | `6f692991de37db49abc982989d10d4722c3e1a7925e41cf7d25bee04d5899dc0` |
 | Static audit | 272 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 153 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Reflex using theme Skin default` with real Reflex skin loaded (`Skin Folder ...\data\skin\Reflex`); Basic Home renders weather (6 C overcast), clock/date, left sidebar and clean static menu (My TV selected, Videos, Plugins, Music, Radio, Pictures, Settings); no raw #subitem labels |
 
