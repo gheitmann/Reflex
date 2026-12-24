@@ -1034,5 +1034,32 @@
 		
 <import>common.overlay.xml</import>
 
-</controls>
+
+    <control>
+      <description>compatibility stub: BtnSearch</description>
+      <type>button</type>
+      <id>11</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: MetadataProgressBar</description>
+      <type>progress</type>
+      <id>12</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <innerheight>1</innerheight>
+      <label></label>
+    </control>
+    </controls>
 </window>

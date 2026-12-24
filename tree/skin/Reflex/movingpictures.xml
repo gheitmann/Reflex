@@ -780,5 +780,132 @@ multiple view modes.
 <import>movingpictures.mediainfo.filmstrip.xml</import>
 <import>movingpictures.mediainfo.thumbview.xml</import>
 -->
-</controls>
+
+    <control>
+      <description>compatibility stub: filterButton</description>
+      <type>button</type>
+      <id>4</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: settingsButton</description>
+      <type>button</type>
+      <id>5</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: textToggleButton</description>
+      <type>button</type>
+      <id>7</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: loadingImage</description>
+      <type>image</type>
+      <id>12</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: workingAnimation</description>
+      <type>animation</type>
+      <id>13</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textures>common.waiting.1.png</textures>
+      <Duration>0:0:01.5</Duration>
+    </control>
+    <control>
+      <description>compatibility stub: parentalControlsIndicator</description>
+      <type>image</type>
+      <id>16</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: filteringIndicator</description>
+      <type>image</type>
+      <id>17</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: movieStartIndicator</description>
+      <type>image</type>
+      <id>18</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: searchButton</description>
+      <type>button</type>
+      <id>19</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: scanNewMoviesButton</description>
+      <type>button</type>
+      <id>20</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    </controls>
 </window>
