@@ -8,7 +8,7 @@ fanart home overlays, weather, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Reflex-0.0.1.8-MP139.mpe1`, 47,240,116 bytes, 1,815 files |
+| Package | `Reflex-0.0.1.9-MP139.mpe1`, 47,240,116 bytes, 1,815 files |
 | Extension GUID | `1f479ec0-f8fc-4598-ab38-77e862fa627a` |
 | SHA-256 | `6bb17cd1d27a86544adc949fe6743aee1b47dcc60349ad8de21c9c0465bb77ef` |
 | Static audit | 272 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 153 unresolved texture names are plugin/logo assets |
@@ -38,6 +38,7 @@ fanart home overlays, weather, logos and plugin window skins.
 - Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
   (unknown control in 1.39).
 
+- 0.0.1.9: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 0.0.1.8: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: the Layout and Switch View buttons are menubutton controls (controls 2 and 5), Refresh stays control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for Reflex. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - 0.0.1.7: `RadioTime.xml` gains the Fast Presets button (control 11,
   `#RadioTime.Translation.FastPresets.Label`) between Random (10) and the
@@ -61,6 +62,6 @@ fanart home overlays, weather, logos and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Reflex-0.0.1.8-MP139.mpe1`, then select **Reflex** in the skin settings.
+`Reflex-0.0.1.9-MP139.mpe1`, then select **Reflex** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
