@@ -790,5 +790,135 @@
 		<import>common.facade.scrolling.xml</import>
 		<import>common.overlay.xml</import>
 		
-    </controls>
+        <control>
+      <description>compat stub 8</description>
+      <type>button</type>
+      <id>8</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 11</description>
+      <type>image</type>
+      <id>11</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 21</description>
+      <type>image</type>
+      <id>21</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 22</description>
+      <type>image</type>
+      <id>22</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 36</description>
+      <type>label</type>
+      <id>36</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 37</description>
+      <type>label</type>
+      <id>37</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 38</description>
+      <type>label</type>
+      <id>38</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 39</description>
+      <type>label</type>
+      <id>39</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 40</description>
+      <type>label</type>
+      <id>40</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 41</description>
+      <type>label</type>
+      <id>41</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 2001</description>
+      <type>image</type>
+      <id>2001</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 2002</description>
+      <type>image</type>
+      <id>2002</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 2003</description>
+      <type>image</type>
+      <id>2003</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+  </controls>
 </window>
