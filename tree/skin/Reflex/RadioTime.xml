@@ -182,6 +182,18 @@
 					<label>#RadioTime.Translation.Random.Label</label>
 					<onright>50</onright>
 					<onup>9</onup>
+					<ondown>11</ondown>
+					<visible>!Control.HasFocus(50)</visible>
+					<animation effect="slide" time="350" start="-350,0" tween="quadratic" easing="out" reversible="false">visible</animation>
+					<animation effect="slide" time="250" end="-350,0" tween="quadratic" easing="in" reversible="false">hidden</animation>
+				</control>
+				<control>
+					<description>Fast Presets</description>
+					<type>button</type>
+					<id>11</id>
+					<label>#RadioTime.Translation.FastPresets.Label</label>
+					<onright>50</onright>
+					<onup>10</onup>
 					<ondown>5</ondown>
 					<visible>!Control.HasFocus(50)</visible>
 					<animation effect="slide" time="350" start="-350,0" tween="quadratic" easing="out" reversible="false">visible</animation>

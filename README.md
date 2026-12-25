@@ -8,9 +8,9 @@ fanart home overlays, weather, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Reflex-0.0.1.6-MP139.mpe1`, 47,239,995 bytes, 1,815 files |
+| Package | `Reflex-0.0.1.7-MP139.mpe1`, 47,239,988 bytes, 1,815 files |
 | Extension GUID | `1f479ec0-f8fc-4598-ab38-77e862fa627a` |
-| SHA-256 | `f7d57a16f136ef1f3b233afde26ac3b73139d5b05690ca5b8404bc6b2f230952` |
+| SHA-256 | `d8ed3216f2055cf1435e10d43f42f4247e8258dd519ffc776c7f5e8f605535a7` |
 | Static audit | 272 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 153 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Reflex using theme Skin default` with real Reflex skin loaded (`Skin Folder ...\data\skin\Reflex`); Basic Home renders weather (6 C overcast), clock/date, left sidebar and clean static menu (My TV selected, Videos, Plugins, Music, Radio, Pictures, Settings); no raw #subitem labels |
 
@@ -38,6 +38,13 @@ fanart home overlays, weather, logos and plugin window skins.
 - Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
   (unknown control in 1.39).
 
+- 0.0.1.7: `RadioTime.xml` gains the Fast Presets button (control 11,
+  `#RadioTime.Translation.FastPresets.Label`) between Random (10) and the
+  Search button (5), taken from the RadioTime plugin's own Reflex layout.
+  RadioTime no longer logs missing controls. P4 sweep: x64 53/56 windows
+  open (same three pre-existing sweep failures MultiShortcut, MyMenu,
+  Xtreme), x86 56/56, 0 skin errors. Open conflicts now 4: MPEIPlugin,
+  MyFilms, MyPrograms, ShowTimes.
 - 0.0.1.6: the released package now installs the adopted compatibility stub layouts in
   `movingpictures.xml`, `TVSeries.xml` and `mvCentral.xml`; `myLyrics.xml` gained an
   invisible compatibility stub for MyLyrics control 118 (`GuIelementProgTrack`).
@@ -53,6 +60,6 @@ fanart home overlays, weather, logos and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Reflex-0.0.1.6-MP139.mpe1`, then select **Reflex** in the skin settings.
+`Reflex-0.0.1.7-MP139.mpe1`, then select **Reflex** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
