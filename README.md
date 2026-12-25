@@ -8,9 +8,9 @@ fanart home overlays, weather, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Reflex-0.0.1.5-MP139.mpe1`, 47,239,511 bytes, 1,815 files |
+| Package | `Reflex-0.0.1.6-MP139.mpe1`, 47,239,995 bytes, 1,815 files |
 | Extension GUID | `1f479ec0-f8fc-4598-ab38-77e862fa627a` |
-| SHA-256 | `fd5ca8d99cc738f7b30e69f61cc44418dd5677f6079063d55214d9b610284518` |
+| SHA-256 | `f7d57a16f136ef1f3b233afde26ac3b73139d5b05690ca5b8404bc6b2f230952` |
 | Static audit | 272 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 153 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Reflex using theme Skin default` with real Reflex skin loaded (`Skin Folder ...\data\skin\Reflex`); Basic Home renders weather (6 C overcast), clock/date, left sidebar and clean static menu (My TV selected, Videos, Plugins, Music, Radio, Pictures, Settings); no raw #subitem labels |
 
@@ -38,12 +38,21 @@ fanart home overlays, weather, logos and plugin window skins.
 - Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
   (unknown control in 1.39).
 
+- 0.0.1.6: the released package now installs the adopted compatibility stub layouts in
+  `movingpictures.xml`, `TVSeries.xml` and `mvCentral.xml`; `myLyrics.xml` gained an
+  invisible compatibility stub for MyLyrics control 118 (`GuIelementProgTrack`).
+  MovingPictures, MP-TVSeries, mvCentral and MyLyrics no longer log missing control
+  ids. P4 sweep: x64 53/56 windows open (same three pre-existing sweep failures
+  MultiShortcut, MyMenu, Xtreme), x86 56/56, 0 skin errors. Open conflicts now 5:
+  MPEIPlugin (`myextensions2.xml:9-11`), MyFilms (`MyFilms.xml:8,11,21,22,36-41,2001-2003`),
+  MyPrograms (`myprograms.xml:3`), RadioTime (`radiotime.xml:11`), ShowTimes
+  (`ShowTimesGUI.xml:51-53,55,56`).
 - 0.0.1.5: plugin layouts and media that plugin packages used to install under `%Skin%\Reflex` (570 files) are now part of the skin package; `movingpictures.xml`, `TVSeries.xml` and `mvCentral.xml` received the plugins' compatibility stub controls. Standalone sweep: 56/56 plugin windows open on x64 and x86, 0 skin errors; 9 plugins still log missing control ids from Reflex's older layouts.
 - 0.0.1.4: added `Media/warning-icon.png` from the 1.39 reference skins to remove the missing-texture log error.
 
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Reflex-0.0.1.5-MP139.mpe1`, then select **Reflex** in the skin settings.
+`Reflex-0.0.1.6-MP139.mpe1`, then select **Reflex** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
