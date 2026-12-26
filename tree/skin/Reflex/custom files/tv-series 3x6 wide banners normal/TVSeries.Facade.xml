@@ -238,7 +238,7 @@
                     <posY>325</posY>
                     <width>210</width>
                     <keepaspectratio>yes</keepaspectratio>
-                    <texture>logos/mpaa/large/mpaa_nc17.png</texture>
+                    <texture>-</texture>
                     <visible>string.contains(#mpaarating, Rated NC-17)</visible>
                   </control>
 

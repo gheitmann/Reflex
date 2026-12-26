@@ -272,7 +272,7 @@
             <posY>241</posY>
             <textcolor>ff6aa5cb</textcolor>
             <label>#SubCentral.Translation.Season.Label:</label>
-            <animation effect="Fade" time="250">VisibleChange:</animation>
+            <animation effect="Fade" time="250">VisibleChange</animation>
         </control>
 		
         <control>
