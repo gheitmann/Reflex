@@ -5,6 +5,17 @@
 	<define>#header.label:#myfilms.config.pluginname - #myfilms.view</define>
 	<allowoverlay>yes</allowoverlay>
 	<controls>
+    <!-- MyFilms skin interface version (plugin requirement V1.0) -->
+    <settings>
+      <skininterfaceversion>
+        <version>
+          <major>1</major>
+          <minor>0</minor>
+          <build>0</build>
+          <revision>0</revision>
+        </version>
+      </skininterfaceversion>
+    </settings>
 
 		<control>
 			<id>0</id>
