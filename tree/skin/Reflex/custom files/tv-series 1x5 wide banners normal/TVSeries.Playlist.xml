@@ -101,7 +101,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>100</posX>
 			<posY>185</posY>
@@ -419,7 +419,7 @@
 		<control>
 			<description>Episode Description</description>
 			<type>textboxscrollup</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>750</posX>
 		    <posY>260</posY>
 		    <width>500</width>
@@ -435,7 +435,7 @@
 		<control>
 			<description>Episode Description</description>
 			<type>textboxscrollup</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>30</posX>
 		    <posY>260</posY>
 		    <width>470</width>
@@ -599,7 +599,7 @@
 			<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="0">Hidden</animation>
 			<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="400" delay="500">WindowOpen</animation>
 			<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="200">WindowClose</animation>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>340</posY>
@@ -612,7 +612,7 @@
 			<animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="400" delay="0">Hidden</animation>
 			<animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="400" delay="500">WindowOpen</animation>
 			<animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="400" delay="200">WindowClose</animation>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>885</posX>
 			<posY>0</posY>

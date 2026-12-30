@@ -311,7 +311,7 @@ multiple view modes.
 	</control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>100</posX>
       <posY>185</posY>
@@ -570,7 +570,7 @@ multiple view modes.
 	<!--            :: FILMSTRIP / COVERFLOW VIEW ::            -->
 	
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
 		<posX>0</posX>
@@ -630,7 +630,7 @@ multiple view modes.
 	<control>
 		<description>Heading text label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
       <posX>692</posX>
       <posY>250</posY>
       <width>380</width>
@@ -665,7 +665,7 @@ multiple view modes.
 	<control>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>0</posX>
 		<posY>950</posY>
 		<width>1920</width>
@@ -681,7 +681,7 @@ multiple view modes.
 	<control>
 		<description>Selected item Label media playing</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1793</posX>
 		<posY>950</posY>
 		<width>1920</width>
@@ -753,7 +753,7 @@ multiple view modes.
 			<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="0">Hidden</animation>
 			<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="400" delay="500">WindowOpen</animation>
 			<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="200">WindowClose</animation>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>354</posY>
@@ -766,7 +766,7 @@ multiple view modes.
 			<animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="400" delay="0">Hidden</animation>
 			<animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="400" delay="500">WindowOpen</animation>
 			<animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="400" delay="200">WindowClose</animation>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>885</posX>
 			<posY>0</posY>

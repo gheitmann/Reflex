@@ -599,7 +599,7 @@
 <control>
 	<description>RSS background</description>
 	<type>image</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>250</posX>
 	<posY>1029</posY>
 	<width>1670</width>
@@ -613,7 +613,7 @@
 <control>
 	<description>RSS image</description>
 	<type>image</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>0</posX>
 	<posY>625</posY>
 	<width>140</width>
@@ -628,7 +628,7 @@
 <control>
 	<description>RSS items</description>
 	<type>fadelabel</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>330</posX>
 	<posY>1039</posY>
 	<width>1580</width>
@@ -648,7 +648,7 @@
 	<control>
 		<description>Latest music 1 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>176</posY>
 		<width>450</width>
@@ -660,7 +660,7 @@
 	<control>
 		<description>Latest music 1</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1670</posX>
 		<posY>191</posY>
 		<width>198</width>
@@ -673,7 +673,7 @@
 	<control>
 		<description>Latest music 1</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1670</posX>
 		<posY>191</posY>
 		<width>198</width>
@@ -686,7 +686,7 @@
 	<control>
 		<description>Latest music 2 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>426</posY>
 		<width>450</width>
@@ -698,7 +698,7 @@
 	<control>
 		<description>Latest music 2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1670</posX>
 		<posY>441</posY>
 		<width>198</width>
@@ -711,7 +711,7 @@
 	<control>
 		<description>Latest music 2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1670</posX>
 		<posY>441</posY>
 		<width>198</width>
@@ -724,7 +724,7 @@
 	<control>
 		<description>Latest music 3 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>676</posY>
 		<width>450</width>
@@ -736,7 +736,7 @@
 	<control>
 		<description>Latest music 3</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1670</posX>
 		<posY>691</posY>
 		<width>198</width>
@@ -749,7 +749,7 @@
 	<control>
 		<description>Latest music 3</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1670</posX>
 		<posY>691</posY>
 		<width>198</width>
@@ -775,7 +775,7 @@
 	<control>
 		<description>Latest music 2 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>441</posY>
 		<width>200</width>
@@ -788,7 +788,7 @@
 	<control>
 		<description>Latest music 3 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>691</posY>
 		<width>200</width>
@@ -864,7 +864,7 @@
 	<control>
 		<description>Latest recording 1 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>176</posY>
 		<width>450</width>
@@ -876,7 +876,7 @@
 	<control>
 		<description>Latest recording 1</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1618</posX>
 		<posY>249</posY>
 		<width>250</width>
@@ -889,7 +889,7 @@
 	<control>
 		<description>Latest recording 1</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1618</posX>
 		<posY>249</posY>
 		<width>250</width>
@@ -902,7 +902,7 @@
 	<control>
 		<description>Latest recording 2 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>426</posY>
 		<width>450</width>
@@ -914,7 +914,7 @@
 	<control>
 		<description>Latest recording 2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1618</posX>
 		<posY>499</posY>
 		<width>250</width>
@@ -927,7 +927,7 @@
 	<control>
 		<description>Latest recording 2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1618</posX>
 		<posY>499</posY>
 		<width>250</width>
@@ -940,7 +940,7 @@
 	<control>
 		<description>Latest recording 3 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>676</posY>
 		<width>450</width>
@@ -952,7 +952,7 @@
 	<control>
 		<description>Latest recording 3</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1618</posX>
 		<posY>749</posY>
 		<width>250</width>
@@ -965,7 +965,7 @@
 	<control>
 		<description>Latest recording 3</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1618</posX>
 		<posY>749</posY>
 		<width>250</width>
@@ -978,7 +978,7 @@
 	<control>
 		<description>Latest recording 1 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>191</posY>
 		<width>400</width>
@@ -992,7 +992,7 @@
 	<control>
 		<description>Latest recording 2 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>441</posY>
 		<width>400</width>
@@ -1006,7 +1006,7 @@
 	<control>
 		<description>Latest recording 3 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>691</posY>
 		<width>400</width>
@@ -1083,7 +1083,7 @@
 	<control>
 		<description>Latest movie 1 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>176</posY>
 		<width>450</width>
@@ -1095,7 +1095,7 @@
 	<control>
 		<description>Latest movie 1</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>191</posY>
 		<width>140</width>
@@ -1108,7 +1108,7 @@
 	<control>
 		<description>Latest movie 2 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>426</posY>
 		<width>450</width>
@@ -1120,7 +1120,7 @@
 	<control>
 		<description>Latest movie 2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>441</posY>
 		<width>140</width>
@@ -1133,7 +1133,7 @@
 	<control>
 		<description>Latest movie 3 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>676</posY>
 		<width>450</width>
@@ -1145,7 +1145,7 @@
 	<control>
 		<description>Latest movie 3</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>691</posY>
 		<width>140</width>
@@ -1158,7 +1158,7 @@
 	<control>
 		<description>Latest movie 1 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>191</posY>
 		<width>250</width>
@@ -1171,7 +1171,7 @@
 	<control>
 		<description>Latest movie 2 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>441</posY>
 		<width>250</width>
@@ -1184,7 +1184,7 @@
 	<control>
 		<description>Latest movie 3 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>691</posY>
 		<width>250</width>
@@ -1261,7 +1261,7 @@
 	<control>
 		<description>Latest tv-series 1 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>176</posY>
 		<width>450</width>
@@ -1273,7 +1273,7 @@
 	<control>
 		<description>Latest tv-series 1</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>191</posY>
 		<width>140</width>
@@ -1286,7 +1286,7 @@
 	<control>
 		<description>Latest tv-series 1</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>191</posY>
 		<width>140</width>
@@ -1299,7 +1299,7 @@
 	<control>
 		<description>Latest tv-series 2 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>426</posY>
 		<width>450</width>
@@ -1311,7 +1311,7 @@
 	<control>
 		<description>Latest tv-series 2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>441</posY>
 		<width>140</width>
@@ -1324,7 +1324,7 @@
 	<control>
 		<description>Latest tv-series 2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>441</posY>
 		<width>140</width>
@@ -1337,7 +1337,7 @@
 	<control>
 		<description>Latest tv-series 3 background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1433</posX>
 		<posY>676</posY>
 		<width>450</width>
@@ -1349,7 +1349,7 @@
 	<control>
 		<description>Latest tv-series 3</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>691</posY>
 		<width>140</width>
@@ -1362,7 +1362,7 @@
 	<control>
 		<description>Latest tv-series 3</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1727</posX>
 		<posY>691</posY>
 		<width>140</width>
@@ -1375,7 +1375,7 @@
 	<control>
 		<description>Latest tv-series 1 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>191</posY>
 		<width>250</width>
@@ -1388,7 +1388,7 @@
 	<control>
 		<description>Latest tv-series 2 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>441</posY>
 		<width>250</width>
@@ -1401,7 +1401,7 @@
 	<control>
 		<description>Latest tv-series 3 title</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1458</posX>
 		<posY>691</posY>
 		<width>250</width>
@@ -1414,7 +1414,7 @@
 	<control>
 		<description>Latest tv-series 1 index</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1500</posX>
 		<posY>341</posY>
 		<width>185</width>
@@ -1427,7 +1427,7 @@
 	<control>
 		<description>Latest tv-series 2 index</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1500</posX>
 		<posY>591</posY>
 		<width>185</width>
@@ -1440,7 +1440,7 @@
 	<control>
 		<description>Latest tv-series 3 index</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1500</posX>
 		<posY>841</posY>
 		<width>185</width>

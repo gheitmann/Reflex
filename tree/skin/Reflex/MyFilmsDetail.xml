@@ -235,7 +235,7 @@
 		<control>
 			<description>Secondary Title</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>170</posY>
 			<label>#myfilms.user.secondarytitle.value</label>
@@ -248,7 +248,7 @@
 		<control>
 			<description>Master Title</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<type>fadelabel</type>
 			<posX>440</posX>
 			<posY>210</posY>
@@ -261,7 +261,7 @@
 		</control>
 		<control>
 			<type>imagelist</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1500</posX>
 			<posY>810</posY>
 			<width>230</width>
@@ -280,7 +280,7 @@
 		<control>
 			<description>Year - Duration Value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>240</posY>
 			<width>600</width>
@@ -292,7 +292,7 @@
 		<control>
 			<description>Director Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>270</posY>
 			<font>player_medium</font>
@@ -305,7 +305,7 @@
 		<control>
 			<description>Director Value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>630</posX>
 			<posY>270</posY>
 			<width>600</width>
@@ -318,7 +318,7 @@
 		<control>
 			<description>User Display Item 1 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>310</posY>
 			<font>player_medium</font>
@@ -329,7 +329,7 @@
 		<control>
 			<description>User Display Item 1 Value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>630</posX>
 			<posY>310</posY>
 			<font>player_medium</font>
@@ -340,7 +340,7 @@
 		<control>
 			<description>User Item 2 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>350</posY>
 			<font>player_medium</font>
@@ -351,7 +351,7 @@
 		<control>
 			<description>User Item 2 Value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>630</posX>
 			<posY>350</posY>
 			<width>600</width>
@@ -362,7 +362,7 @@
 		<control>
 			<description>User Display Item 3 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>390</posY>
 			<width>600</width>
@@ -374,7 +374,7 @@
 		<control>
 			<description>User Display Item 3 Value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>630</posX>
 			<posY>390</posY>
 			<width>600</width>
@@ -385,7 +385,7 @@
 		<control>
 			<description>User Item 4 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>430</posY>
 			<width>600</width>
@@ -397,7 +397,7 @@
 		<control>
 			<description>User Item 4 Value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>630</posX>
 			<posY>430</posY>
 			<width>600</width>
@@ -408,7 +408,7 @@
 		<control>
 			<description>User Item 5 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>470</posY>
 			<width>600</width>
@@ -420,7 +420,7 @@
 		<control>
 			<description>User Item 5 Value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>630</posX>
 			<posY>470</posY>
 			<width>600</width>
@@ -432,7 +432,7 @@
 		<control>
 			<description>Actors Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>270</posY>
 			<font>player_medium</font>
@@ -460,7 +460,7 @@
 		<control>
 			<description>Plot/Description Value</description>
 			<type>textboxscrollup</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>525</posY>
 			<width>950</width>
@@ -474,7 +474,7 @@
 	<control>
 		<description>Comments Value</description>
 		<type>textboxscrollup</type>
-		<id>1</id>
+		<id>0</id>
 			<posX>440</posX>
 			<posY>525</posY>
 			<width>950</width>
@@ -489,7 +489,7 @@
 	<!-- Detailmenu for technical details -->
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>270</posY>
 			<font>player_medium</font>
@@ -501,7 +501,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>270</posY>
 			<width>600</width>
@@ -513,7 +513,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>310</posY>
 			<font>player_medium</font>
@@ -525,7 +525,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>310</posY>
 			<width>600</width>
@@ -537,7 +537,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>350</posY>
 			<font>player_medium</font>
@@ -549,7 +549,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>350</posY>
 			<width>600</width>
@@ -561,7 +561,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>390</posY>
 			<font>player_medium</font>
@@ -573,7 +573,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>390</posY>
 			<width>600</width>
@@ -585,7 +585,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>430</posY>
 			<font>player_medium</font>
@@ -598,7 +598,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>430</posY>
 			<width>600</width>
@@ -610,7 +610,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>470</posY>
 			<font>player_medium</font>
@@ -622,7 +622,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>470</posY>
 			<width>600</width>
@@ -634,7 +634,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>510</posY>
 			<font>player_medium</font>
@@ -646,7 +646,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>510</posY>
 			<width>600</width>
@@ -658,7 +658,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>550</posY>
 			<font>player_medium</font>
@@ -670,7 +670,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>550</posY>
 			<width>600</width>
@@ -682,7 +682,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>590</posY>
 			<font>player_medium</font>
@@ -694,7 +694,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>590</posY>
 			<width>600</width>
@@ -706,7 +706,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>630</posY>
 			<font>player_medium</font>
@@ -718,7 +718,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>630</posY>
 			<width>600</width>
@@ -730,7 +730,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>440</posX>
 			<posY>670</posY>
 			<font>player_medium</font>
@@ -742,7 +742,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>670</posY>
 			<label>#myfilms.db.date.value</label>
@@ -754,7 +754,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>900</posX>
 			<posY>270</posY>
 			<label>#myfilms.db.borrower.label:</label>
@@ -767,7 +767,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1110</posX>
 			<posY>430</posY>
 			<label>#myfilms.db.borrower.value</label>
@@ -780,7 +780,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1000</posX>
 			<posY>270</posY>
 			<label>#myfilms.db.mediatype.label:</label>
@@ -793,7 +793,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1200</posX>
 			<posY>270</posY>
 			<label>#myfilms.db.mediatype.value</label>
@@ -805,7 +805,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1000</posX>
 			<posY>310</posY>
 			<label>#myfilms.db.medialabel.label:</label>
@@ -818,7 +818,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1200</posX>
 			<posY>310</posY>
 			<label>#myfilms.db.medialabel.value</label>
@@ -830,7 +830,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1000</posX>
 			<posY>350</posY>
 			<label>#myfilms.db.size.label:</label>
@@ -843,7 +843,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1200</posX>
 			<posY>350</posY>
 			<label>#myfilms.db.size.value MB</label>
@@ -855,7 +855,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1000</posX>
 			<posY>390</posY>
 			<label>#myfilms.db.disks.label:</label>
@@ -868,7 +868,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1200</posX>
 			<posY>390</posY>
 			<label>#myfilms.db.disks.value</label>
@@ -881,7 +881,7 @@
 
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1000</posX>
 			<posY>430</posY>
 			<label>#myfilms.user.sourcetrailer.label (#myfilms.user.sourcetrailer.count):</label>
@@ -894,7 +894,7 @@
 		</control>
 		<control>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1200</posX>
 			<posY>430</posY>
 			<label>#myfilms.user.sourcetrailer.value</label>

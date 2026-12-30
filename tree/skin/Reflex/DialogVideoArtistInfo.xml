@@ -68,7 +68,7 @@
     <control>
       <description>Born</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>640</posX>
       <posY>250</posY>
       <font>main_medium</font>
@@ -81,7 +81,7 @@
     <control>
       <description>Date of Birth</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>740</posX>
       <posY>250</posY>
       <width>711</width>
@@ -144,7 +144,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1410</posX>
       <posY>185</posY>
