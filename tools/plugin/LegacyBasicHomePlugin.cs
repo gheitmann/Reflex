@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
+using System.Threading;
 using System.Xml;
-using System.Windows.Forms;
 using MediaPortal.Configuration;
 using MediaPortal.GUI.Library;
 
@@ -33,7 +33,8 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
         private int submenuIndex;
         private int imageToggle;
         private bool started;
-        private Timer focusTimer;
+        private System.Threading.Timer focusTimer;
+        private int focusTickPending;
         private bool focusedOnce;
 
         private static string Property(MenuEntry e, string name)
@@ -352,10 +353,8 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             }
             GUIGraphicsContext.OnNewAction += OnAction;
             GUIPropertyManager.OnPropertyChanged += OnPropertyChanged;
-            focusTimer = new Timer();
-            focusTimer.Interval = 400;
-            focusTimer.Tick += FocusTimerTick;
-            focusTimer.Enabled = true;
+            Interlocked.Exchange(ref focusTickPending, 0);
+            focusTimer = new System.Threading.Timer(FocusTimerCallback, null, 400, 400);
             started = true;
         }
 
@@ -411,7 +410,27 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             });
         }
 
-        private void FocusTimerTick(object sender, EventArgs e)
+        private void FocusTimerCallback(object state)
+        {
+            if (!started) return;
+            // Coalesce ticks while a GUI-thread callback is in flight so the
+            // message queue cannot be flooded from the timer thread.
+            if (Interlocked.Exchange(ref focusTickPending, 1) != 0) return;
+            try
+            {
+                RunOnGuiThread((p1, p2, data) =>
+                {
+                    if (started) FocusTimerTick();
+                    return 0;
+                });
+            }
+            finally
+            {
+                Interlocked.Exchange(ref focusTickPending, 0);
+            }
+        }
+
+        private void FocusTimerTick()
         {
             if (GUIWindowManager.ActiveWindow != BasicHomeWindow)
             {
@@ -439,13 +458,14 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
 
         public void Stop()
         {
-            if (focusTimer != null) { focusTimer.Enabled = false; focusTimer.Dispose(); focusTimer = null; }
-            if (started)
+            bool wasStarted = started;
+            started = false;
+            if (focusTimer != null) { focusTimer.Dispose(); focusTimer = null; }
+            if (wasStarted)
             {
                 GUIGraphicsContext.OnNewAction -= OnAction;
                 GUIPropertyManager.OnPropertyChanged -= OnPropertyChanged;
             }
-            started = false;
         }
 
         public string PluginName() { return "Legacy BasicHome (Maya/MayaHD/Reflex)"; }
