@@ -170,7 +170,7 @@
         <control>
             <description>Paused</description>
             <type>label</type>
-            <id>7</id>
+            <id>0</id>
             <posX>247</posX>
         	<posY>620</posY>
             <label>#Paused</label>
