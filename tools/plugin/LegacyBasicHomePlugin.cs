@@ -293,7 +293,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             else if (w == 10 || w == 109 || w == 115)
             {
                 submenuActive = false;
-                SetProp("#subitem1", " ");
+                SetBlank("#subitem1");
                 SetNeighbours();
             }
             else if (w == 2 && submenuActive)

@@ -6,6 +6,8 @@ fanart home overlays, weather, logos and plugin window skins.
 
 ## Status
 
+Latest package: `Reflex-0.0.3.2-MP139.mpe1` (48,076,696 bytes); rebuilds `LegacyBasicHomePlugin.dll` with `SetBlank("#subitem1")` on submenu exit so stale submenu labels and arrows are cleared.
+
 | Item | Value |
 |---|---|
 | Package | `Reflex-0.0.1.9-MP139.mpe1`, 47,240,116 bytes, 1,815 files |
