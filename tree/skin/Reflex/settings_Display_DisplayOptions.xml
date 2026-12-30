@@ -16,14 +16,14 @@
 		<posY>60</posY>
 		<width>820</width>
 		<height>640</height>
-		<texture>settings_main_panel.png</texture>
+		texturesettings_main_panel.pngsettings_main_panel.png
 	</control>
 	
 	<control>
 		<animation effect="fade" time="100">WindowOpen</animation>
 		<animation effect="fade" time="100">WindowClose</animation>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>504</posX>
 		<posY>125</posY>
 		<width>500</width>

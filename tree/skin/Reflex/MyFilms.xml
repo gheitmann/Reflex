@@ -236,7 +236,7 @@
 	</control>
 </control>
 			<control>
-				<id>1</id>
+				<id>0</id>
 				<description>Update Status</description>
 				<label>#myfilms.statusmessage</label>
 				<type>fadelabel</type>

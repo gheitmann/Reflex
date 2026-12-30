@@ -18,11 +18,11 @@
             <posY>60</posY>
             <width>820</width>
             <height>640</height>
-            <texture>settings_main_panel.png</texture>
+            texturesettings_main_panel.pngsettings_main_panel.png
         </control>
 		
         <control>
-            <id>1</id>
+            <id>0</id>
             <type>fadelabel</type>
             <posX>504</posX>
             <posY>125</posY>
@@ -42,13 +42,13 @@
             <animation effect="Fade" time="250">WindowOpen</animation>
             <animation effect="Fade" time="250">WindowClose</animation>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>265</posY>
                 <width>595</width>
                 <height>36</height>
-                <texture>settings_setupguide_wide.png</texture>
+                texturesettings_setupguide_wide.pngsettings_setupguide_wide.png
             </control>
             <control>
                 <id>11</id>
@@ -78,13 +78,13 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>303</posY>
                 <width>595</width>
                 <height>36</height>
-                <texture>settings_setupguide_wide.png</texture>
+                texturesettings_setupguide_wide.pngsettings_setupguide_wide.png
             </control>
             <control>
                 <id>12</id>
@@ -114,13 +114,13 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>341</posY>
                 <width>595</width>
                 <height>36</height>
-                <texture>settings_setupguide_wide.png</texture>
+                texturesettings_setupguide_wide.pngsettings_setupguide_wide.png
             </control>
             <control>
                 <id>13</id>
@@ -150,13 +150,13 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>379</posY>
                 <width>595</width>
                 <height>36</height>
-                <texture>settings_setupguide_wide.png</texture>
+                texturesettings_setupguide_wide.pngsettings_setupguide_wide.png
             </control>
             <control>
                 <id>14</id>
@@ -186,13 +186,13 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>417</posY>
                 <width>595</width>
                 <height>36</height>
-                <texture>settings_setupguide_wide.png</texture>
+                texturesettings_setupguide_wide.pngsettings_setupguide_wide.png
             </control>
             <control>
                 <id>15</id>
@@ -222,13 +222,13 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>455</posY>
                 <width>595</width>
                 <height>36</height>
-                <texture>settings_setupguide_wide.png</texture>
+                texturesettings_setupguide_wide.pngsettings_setupguide_wide.png
             </control>
             <control>
                 <id>16</id>
@@ -258,13 +258,13 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>493</posY>
                 <width>595</width>
                 <height>36</height>
-                <texture>settings_setupguide_wide.png</texture>
+                texturesettings_setupguide_wide.pngsettings_setupguide_wide.png
             </control>
             <control>
                 <id>17</id>

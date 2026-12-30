@@ -110,7 +110,7 @@
 		<control>
 			<description>Total Duration for tracks by artist smallicons/bigicons</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1784</posX>
 			<posY>767</posY>
 			<width>920</width>
@@ -125,7 +125,7 @@
 			<control>
 			<description>Total Duration for tracks by artist filmstrip/coverflow</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1784</posX>
 			<posY>801</posY>
 			<width>920</width>
@@ -730,7 +730,7 @@
 			</control>
 			
 			<control>
-				<id>1</id>
+				<id>0</id>
 				<type>image</type>
 				<posX>885</posX>
 				<posY>0</posY>

@@ -17,7 +17,7 @@
 		</control>
 		
 		<control>
-			<id>999</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>100</posY>
@@ -30,7 +30,7 @@
 		<import>common.time.xml</import>
 		
 		<control>
-			<id>999</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>37</posX>
 			<posY>120</posY>
@@ -41,7 +41,7 @@
 		</control>
 		
 		<control>
-			<id>999</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>380</posX>
 			<posY>120</posY>
@@ -142,7 +142,7 @@
       <control>
         <description>Highscore: label</description>
         <type>label</type>
-        <id>205</id>
+        <id>0</id>
         <posX>95</posX>
         <posY>640</posY>
         <label>19008</label>
@@ -150,7 +150,7 @@
       <control>
         <description>Highscore</description>
         <type>label</type>
-        <id>206</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>640</posY>
         <width>288</width>

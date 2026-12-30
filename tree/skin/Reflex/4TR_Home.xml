@@ -253,7 +253,7 @@
 	<control>
 		<description>Recording Channel</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>793</posY>
 		<width>85</width>

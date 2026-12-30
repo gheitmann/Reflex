@@ -67,7 +67,7 @@
 		<posX>340</posX>
 		<posY>354</posY>
 		<label>287</label>
-		<font>Segoe Light16</font>
+		<font>font16</font>
 		<textcolor>ff85cffe</textcolor>
 		<visible>Control.IsVisible(850)</visible>
     </control>
@@ -75,12 +75,12 @@
     <control>
 		<description>Audio label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<width>400</width>
 		<posX>340</posX>
 		<posY>354</posY>
 		<label>292</label>
-		<font>Segoe Light16</font>
+		<font>font16</font>
 		<textcolor>ff85cffe</textcolor>
 		<visible>Control.IsVisible(500)</visible>
     </control>
@@ -88,12 +88,12 @@
     <control>
 		<description>Video label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<width>400</width>
 		<posX>340</posX>
 		<posY>354</posY>
 		<label>291</label>
-		<font>Segoe Light16</font>
+		<font>font16</font>
 		<textcolor>ff85cffe</textcolor>
 		<visible>Control.IsVisible(700)</visible>
     </control>
@@ -328,7 +328,7 @@
     <control>
       <description>Sub Menu Background (subtitles)</description>
       <type>image</type>
-      <id>302</id>
+      <id>0</id>
       <posX>782</posX>
       <posY>-2000</posY>
       <width>462</width>

@@ -22,7 +22,7 @@
 		<height>100</height>
 		<label>television</label>
 		<textcolor>6aa5cb</textcolor>
-		<font>Segoe Light40</font>
+		<font>font22</font>
 	</control>
 
 	<control>
@@ -182,12 +182,12 @@
 	<control>
 		<description>TV background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>515</posX>
 		<posY>20</posY>
 		<width>753</width>
 		<height>480</height>
-		<texture>tvhome_tvframe_big.png</texture>
+		texturetvhome_tvframe_big.pngtvhome_tvframe_big.png
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
 	</control>
@@ -211,7 +211,7 @@
 	<control>
 		<description>Playing Channel</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>-2000</posX>
 		<posY>418</posY>
 		<width>50</width>
@@ -224,7 +224,7 @@
 	<control>
 		<description>Play info label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<width>750</width>
 		<height>37</height>
 		<posX>562</posX>
@@ -245,7 +245,7 @@
 		<posY>500</posY>
 		<width>750</width>
 		<label>#TV.View.title</label>
-		<font>Segoe Light32</font>
+		<font>font22</font>
 		<align>left</align>
 		<textcolor>ffffff</textcolor>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -269,7 +269,7 @@
 	<control>
 		<description>Progress background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>2576</posX>
 		<posY>480</posY>
 		<width>622</width>

@@ -21,7 +21,7 @@
 				<posY>120</posY>
 				<width>1186</width>
 				<height>739</height>
-				<texture>info_bg.png</texture>
+				textureinfo_bg.pnginfo_bg.png
 				<visible>!Control.HasFocus(50)</visible>
 				<animation effect="fade" time="0">WindowClose</animation>
 				<animation effect="slide" time="150" start="1200,0">visible</animation>
@@ -56,7 +56,7 @@
 				<posY>154</posY>
 				<width>58</width>
 				<height>59</height>
-				<texture>info.png</texture>
+				textureinfo.pnginfo.png
 				<visible>Control.HasFocus(80)</visible>
 			</control>
 -->
@@ -75,7 +75,7 @@
 				<posY>282</posY>
 				<width>67</width>
 				<height>46</height>
-				<texture>watched_icon.png</texture>
+				texturewatched_icon.pngwatched_icon.png
 				<visible>[[[Control.IsVisible(1237)+Control.IsVisible(1242)]|Control.IsVisible(1238)]+facadeview.list+Control.IsVisible(1244)]+Control.HasFocus(80)</visible>
 			</control>
 			<control>
@@ -90,7 +90,7 @@
 				<posY>282</posY>
 				<width>67</width>
 				<height>46</height>
-				<texture>unwatched_icon.png</texture>
+				textureunwatched_icon.pngunwatched_icon.png
 				<visible>[[[Control.IsVisible(1237)+Control.IsVisible(1242)]|Control.IsVisible(1238)]+facadeview.list+Control.IsVisible(1244)]+Control.HasFocus(80)</visible>
 			</control>
 			<control>
@@ -105,7 +105,7 @@
 				<posY>282</posY>
 				<width>67</width>
 				<height>46</height>
-				<texture>watched_icon.png</texture>
+				texturewatched_icon.pngwatched_icon.png
 				<visible>[[[Control.IsVisible(1237)+Control.IsVisible(1242)]|Control.IsVisible(1238)]+facadeview.list+Control.IsVisible(1243)+!Control.IsVisible(1244)]+Control.HasFocus(80)</visible>
 			</control>
 			<control>
@@ -120,7 +120,7 @@
 				<posY>282</posY>
 				<width>67</width>
 				<height>46</height>
-				<texture>unwatched_icon.png</texture>
+				textureunwatched_icon.pngunwatched_icon.png
 				<visible>[[[Control.IsVisible(1237)+Control.IsVisible(1242)]|Control.IsVisible(1238)]+facadeview.list+!Control.IsVisible(1243)+!Control.IsVisible(1244)]+Control.HasFocus(80)</visible>
 			</control>
 			
@@ -204,7 +204,7 @@
 				<posY>154</posY>
 				<width>58</width>
 				<height>59</height>
-				<texture>info.png</texture>
+				textureinfo.pnginfo.png
 				<visible>facadeview.list+[Control.IsVisible(1238)|Control.IsVisible(1237)]+Control.HasFocus(80)</visible>
 			</control>		
 					
@@ -220,7 +220,7 @@
 				<posX>838</posX>
 				<posY>154</posY>
 				<width>1160</width>
-				<font>fontB20</font>
+				<font>font18</font>
 				<align>left</align>
 				<visible>[facadeview.list+Control.IsVisible(1237)]+Control.HasFocus(80)</visible>
 			</control>	
@@ -236,7 +236,7 @@
 				<posX>838</posX>
 				<posY>154</posY>
 				<width>1160</width>
-				<font>fontB20</font>
+				<font>font18</font>
 				<align>left</align>
 				<visible>[facadeview.list+Control.IsVisible(1238)]+Control.HasFocus(80)</visible>
 			</control>			
@@ -503,7 +503,7 @@
 				<posX>745</posX>
 				<posY>447</posY>
 				<width>1090</width>
-				<font>fontB20</font>
+				<font>font18</font>
 				<align>left</align>
 				<visible>facadeview.list+Control.IsVisible(1239)+Control.HasFocus(80)</visible>
 			</control>

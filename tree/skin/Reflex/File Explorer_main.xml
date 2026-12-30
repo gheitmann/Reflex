@@ -25,7 +25,7 @@
       <posY>45</posY>
       <width>1920</width>
       <height>1080</height>
-      <texture>general_overlay.png</texture>
+      texturegeneral_overlay.pnggeneral_overlay.png
     </control>
     <control>
       <description>Menu left</description>
@@ -83,7 +83,7 @@
       <posY>240</posY>
       <height>682</height>
       <width>2</width>
-      <texture>slider_vertical.png</texture>
+      textureslider_vertical.pngslider_vertical.png
       <colordiffuse>darkgray</colordiffuse>
     </control>
     <control>
@@ -117,7 +117,7 @@
       <posX>84</posX>
       <posY>780</posY>
       <label>Test</label>
-      <font>font9</font>
+      <font>mediastream9c</font>
       <align>left</align>
       <textcolor>fff5deb3</textcolor>
     </control>
@@ -128,7 +128,7 @@
       <posX>982</posX>
       <posY>780</posY>
       <label>Test</label>
-      <font>font9</font>
+      <font>mediastream9c</font>
       <align>left</align>
       <textcolor>fff5deb3</textcolor>
     </control>

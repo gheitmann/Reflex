@@ -92,7 +92,7 @@
 				<id>0</id>
 				<width>20</width>
 				<keepaspectratio>yes</keepaspectratio>
-				<texture>MyFilms\online.png</texture>
+				textureonline.pngMyFilms\online.png
 				<visible>string.contains(#myfilms.globalfilter.isonline,True)</visible>
 			</control>
 			
@@ -112,7 +112,7 @@
 				<id>0</id>
 				<width>22</width>
 				<keepaspectratio>yes</keepaspectratio>
-				<texture>stargood.png</texture>
+				texturestargood.pngstargood.png
 				<visible>string.contains(#myfilms.globalfilter.minrating,True)</visible>
 			</control>
 
@@ -1036,7 +1036,7 @@
 			<posY>665</posY>
 			<width>20</width>
 			<height>20</height>
-			<texture>MyFilms\led_red.png</texture>
+			textureled_red.pngMyFilms\led_red.png
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<colordiffuse>c0ffffff</colordiffuse>
@@ -1050,7 +1050,7 @@
 			<posY>665</posY>
 			<width>20</width>
 			<height>20</height>
-			<texture>MyFilms\led_green.png</texture>
+			textureled_green.pngMyFilms\led_green.png
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<colordiffuse>c0ffffff</colordiffuse>
@@ -1064,7 +1064,7 @@
 			<posY>665</posY>
 			<width>20</width>
 			<height>20</height>
-			<texture>MyFilms\led_yellow.png</texture>
+			textureled_yellow.pngMyFilms\led_yellow.png
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<colordiffuse>c0ffffff</colordiffuse>
@@ -1078,7 +1078,7 @@
 			<posY>665</posY>
 			<width>20</width>
 			<height>20</height>
-			<texture>MyFilms\led_grey.png</texture>
+			textureled_grey.pngMyFilms\led_grey.png
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<colordiffuse>c0ffffff</colordiffuse>

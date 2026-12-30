@@ -13,7 +13,7 @@
       <posY>0</posY>
       <width>1920</width>
       <height>1080</height>
-      <texture>blue.png</texture>
+      textureblue.pngblue.png
     </control>
     <import>common.window.xml</import>
     <import>common.time.xml</import>
@@ -136,7 +136,7 @@
       <posY>750</posY>
       <width>234</width>
       <height>234</height>
-      <texture>TvWishList.Icon.png</texture>
+      textureTvWishList.Icon.pngTvWishList.Icon.png
     </control>
     <control>
       <id>22</id>

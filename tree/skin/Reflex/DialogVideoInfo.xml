@@ -296,7 +296,7 @@
 		</control>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>Genre value</description>
 			<type>fadelabel</type>
 			<posX>630</posX>
@@ -310,7 +310,7 @@
 		</control>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>Director txt</description>
 			<type>label</type>
 			<posX>440</posX>
@@ -324,7 +324,7 @@
 		</control>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>Director value</description>
 			<type>fadelabel</type>
 			<posX>630</posX>
@@ -338,7 +338,7 @@
 		</control>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>Year txt</description>
 			<type>label</type>
 			<posX>440</posX>
@@ -354,7 +354,7 @@
 		<control>
 			<description>Year value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>630</posX>
 			<posY>350</posY>
 			<width>600</width>
@@ -366,7 +366,7 @@
 		</control>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>Runtime txt</description>
 			<type>label</type>
 			<posX>440</posX>
@@ -380,7 +380,7 @@
 		</control>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>Runtime value</description>
 			<type>label</type>
 			<posX>630</posX>
@@ -394,7 +394,7 @@
 		</control>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>Votes txt</description>
 			<type>label</type>
 			<posX>440</posX>

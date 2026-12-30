@@ -19,7 +19,7 @@
 		</control>
 		
 		<control>
-		<id>999</id>
+		<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>100</posY>

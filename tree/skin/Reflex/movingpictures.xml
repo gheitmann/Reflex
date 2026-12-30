@@ -561,7 +561,7 @@ multiple view modes.
 		<posY>193</posY>
 		<width>51</width>
 		<height>51</height>
-		<texture>new.png</texture>
+		texturenew.pngnew.png
 		<visible>facadeview.list+Control.IsVisible(50)+!Control.IsVisible(9)+Control.HasThumb(60)</visible>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
@@ -702,7 +702,7 @@ multiple view modes.
 		<posY>252</posY>
 		<width>51</width>
 		<height>51</height>
-		<texture>new.png</texture>
+		texturenew.pngnew.png
 		<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!Control.IsVisible(9)+Control.HasThumb(60)</visible>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>

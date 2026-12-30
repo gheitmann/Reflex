@@ -182,7 +182,7 @@
         <posX>159</posX>
         <posY>622</posY>
         <label>#pipes_time</label>
-        <font>font32</font>
+        <font>font22</font>
         <textcolor>60ffffff</textcolor>
       </control>
     </control>

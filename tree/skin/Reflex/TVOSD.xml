@@ -179,7 +179,7 @@
     <control>
 		<description>Audio label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>210</posX>
 		<posY>430</posY>
 		<font>main18</font>
@@ -190,7 +190,7 @@
     <control>
 		<description>Video label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>210</posX>
 		<posY>430</posY>
 		<font>main18</font>

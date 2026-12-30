@@ -139,7 +139,7 @@
 	<control>
 		<description>View Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>0</posX>
 		<posY>950</posY>
 		<width>1920</width>
@@ -233,7 +233,7 @@
 			<dimColor>0xFFFFFFFF</dimColor>
 			
 			<control>
-				<id>1</id>
+				<id>0</id>
 				<type>image</type>
 				<posX>0</posX>
 				<posY>354</posY>
