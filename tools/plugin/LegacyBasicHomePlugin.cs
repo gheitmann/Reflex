@@ -91,7 +91,15 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             if (!System.IO.File.Exists(path)) return;
 
             XmlDocument doc = new XmlDocument();
-            doc.Load(path);
+            try
+            {
+                doc.Load(path);
+            }
+            catch (Exception ex)
+            {
+                Log.Error("LegacyBasicHome: failed to load config '{0}': {1}", path, ex.Message);
+                return;
+            }
             string mainSection = isReflex ? "ReflexBasicHome" : "MayaBasicHome";
             XmlNode section = doc.SelectSingleNode("/profile/section[@name='" + mainSection + "']");
             if (section == null) return;
@@ -261,6 +269,15 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             }
         }
 
+        private void SyncSubmenuHighlight()
+        {
+            if (!submenuActive || entries.Count == 0) return;
+            List<MenuEntry> children = entries[pointer].Children;
+            if (submenuIndex < 0 || submenuIndex >= children.Count) return;
+            SetProp("#highlightedbutton", "#subitem" + (submenuIndex + 1));
+            try { GUIControl.FocusControl(BasicHomeWindow, 501 + submenuIndex); } catch { }
+        }
+
         private void OnAction(MediaPortal.GUI.Library.Action action)
         {
             if (!started || edgesCountZero()) return;
@@ -268,7 +285,12 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             int w = (int)action.wID;
             if (w == 4)
             {
-                if (submenuActive) { submenuIndex++; if (submenuIndex >= entries[pointer].Children.Count) submenuIndex = 0; }
+                if (submenuActive)
+                {
+                    submenuIndex++;
+                    if (submenuIndex >= entries[pointer].Children.Count) submenuIndex = 0;
+                    SyncSubmenuHighlight();
+                }
                 else
                 {
                     previousPointer = pointer;
@@ -278,7 +300,12 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             }
             else if (w == 3)
             {
-                if (submenuActive) { submenuIndex--; if (submenuIndex < 0) submenuIndex = Math.Max(0, entries[pointer].Children.Count - 1); }
+                if (submenuActive)
+                {
+                    submenuIndex--;
+                    if (submenuIndex < 0) submenuIndex = Math.Max(0, entries[pointer].Children.Count - 1);
+                    SyncSubmenuHighlight();
+                }
                 else
                 {
                     previousPointer = pointer;
@@ -332,28 +359,56 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             started = true;
         }
 
+        private static bool IsGuiThread()
+        {
+            string threadName = System.Threading.Thread.CurrentThread.Name;
+            return threadName == "MPMain" || threadName == "Config Main";
+        }
+
+        private static void RunOnGuiThread(GUIWindowManager.Callback callback)
+        {
+            if (IsGuiThread())
+            {
+                callback(0, 0, null);
+                return;
+            }
+            try
+            {
+                GUIWindowManager.SendThreadCallbackAndWait(callback, 0, 0, null);
+            }
+            catch (Exception ex)
+            {
+                Log.Error("LegacyBasicHome: GUI thread callback failed: {0}", ex.Message);
+            }
+        }
+
         private void OnPropertyChanged(string tag, string tagValue)
         {
             if (!started) return;
-            if (tag == "#currentmoduleid" && tagValue != null && tagValue.IndexOf("35") >= 0)
+            RunOnGuiThread((p1, p2, data) =>
             {
-                SetNeighbours();
-                SetSubmenu();
-                try { GUIControl.FocusControl(BasicHomeWindow, 901); } catch { }
-            }
-            else if (tag == "#highlightedbutton" && tagValue != null && tagValue.StartsWith("#subitem"))
-            {
-                int n;
-                if (int.TryParse(tagValue.Substring(8), out n))
+                if (!started) return 0;
+                if (tag == "#currentmoduleid" && tagValue != null && tagValue.IndexOf("35") >= 0)
                 {
-                    submenuActive = true;
-                    submenuIndex = Math.Max(0, n - 1);
+                    SetNeighbours();
+                    SetSubmenu();
+                    try { GUIControl.FocusControl(BasicHomeWindow, 901); } catch { }
                 }
-            }
-            else if (tag == "#homeitem")
-            {
-                submenuActive = false;
-            }
+                else if (tag == "#highlightedbutton" && tagValue != null && tagValue.StartsWith("#subitem"))
+                {
+                    int n;
+                    if (int.TryParse(tagValue.Substring(8), out n))
+                    {
+                        submenuActive = true;
+                        submenuIndex = Math.Max(0, n - 1);
+                    }
+                }
+                else if (tag == "#homeitem")
+                {
+                    submenuActive = false;
+                }
+                return 0;
+            });
         }
 
         private void FocusTimerTick(object sender, EventArgs e)
