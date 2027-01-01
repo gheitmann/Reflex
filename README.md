@@ -14,13 +14,13 @@ fanart home overlays, weather, logos and plugin window skins.
 
 ## Status
 
-Latest package: `Reflex-0.0.3.3-MP139.mpe1` (48,076,696 bytes); rebuilds `LegacyBasicHomePlugin.dll` with `SetBlank("#subitem1")` on submenu exit so stale submenu labels and arrows are cleared.
+Latest package: `Reflex-0.0.3.3-MP139.mpe1` (48,077,644 bytes); rebuilds `LegacyBasicHomePlugin.dll` with `SetBlank("#subitem1")` on submenu exit so stale submenu labels and arrows are cleared.
 
 | Item | Value |
 |---|---|
-| Package | `Reflex-0.0.3.3-MP139.mpe1`, 47,240,116 bytes, 1,815 files |
+| Package | `Reflex-0.0.3.3-MP139.mpe1`, 48,077,644 bytes, 1,829 files |
 | Extension GUID | `1f479ec0-f8fc-4598-ab38-77e862fa627a` |
-| SHA-256 | `6bb17cd1d27a86544adc949fe6743aee1b47dcc60349ad8de21c9c0465bb77ef` |
+| SHA-256 | `8c5037ecfb20fa938575375c7036962dff3de99243b0e0a85466dd7b8e370681` |
 | Static audit | 272 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 153 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Reflex using theme Skin default` with real Reflex skin loaded (`Skin Folder ...\data\skin\Reflex`); Basic Home renders weather (6 C overcast), clock/date, left sidebar and clean static menu (My TV selected, Videos, Plugins, Music, Radio, Pictures, Settings); no raw #subitem labels |
 
