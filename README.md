@@ -1,5 +1,13 @@
 # Reflex for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/reflex-skin
+- Original author(s): pilehave
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Reflex** skin (0.0.0.161 by pilehave) to MediaPortal
 1.39, x86 and x64. Reflex is a native 1920x1080 skin with custom Reflex fonts,
 fanart home overlays, weather, logos and plugin window skins.
